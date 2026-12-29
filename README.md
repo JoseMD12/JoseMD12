@@ -3,7 +3,6 @@
 <p align="left">
   <a href="https://www.linkedin.com/in/josehmdotta12/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:josehenriquedotta61@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://github.com/JoseMD12/finance-hub" target="_blank"><img src="https://img.shields.io/badge/-FinanceHub-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"></a>
 </p>
 
 Desenvolvedor backend que gosta de sistemas distribuídos, código bem organizado e de ensinar o que aprende.
